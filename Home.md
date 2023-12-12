@@ -1,4 +1,4 @@
-# Welcome to the Arduino-CBUS--Introduction-Series wiki!
+# Welcome to the Arduino CBUS Introduction Series wiki
 
 ### Arduino CBUS® Introduction Series Wiki
  
