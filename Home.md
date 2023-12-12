@@ -4,7 +4,9 @@ This repository serves as a comprehensive record of my Arduino Nano exploration 
 
 This protocol has found widespread adoption among MERG (Model Electronic Railway Group) members, particularly in conjunction with kits featuring PIC microcontrollers. Members have also undertaken efforts to adapt the protocol for Arduino-based modules, leveraging a variety of libraries available for these platforms.
 
-### It is in the very early stages of development with a few examples to get people started. 
+It is in the very early stages of development with a few examples to get people started. 
+
+### Video Series
 
 Throughout this video series, I aim to showcase key libraries and sketches relevant to this endeavour. It's important to note that I have obtained explicit permission from the creators of these libraries and sketches to feature them, with the hope of inspiring others to explore this robust solution.
 
