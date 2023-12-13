@@ -16,3 +16,7 @@ This newfound insight prompted a reconsideration of my initial decision to steer
 
 This change of thought was driven by the first hand experience of witnessing the success and efficiency of Arduino-based control systems, ultimately inspiring a revaluation of my earlier reservations about the CBUS protocol."
 
+-If you take a look at Part 1 video [here.](https://youtu.be/kYrg05snBPU) I give a brief overview.
+
+-In part 2 I show the libraries we will be using [here.](https://youtu.be/K-FWeMZ2L4c)
+
