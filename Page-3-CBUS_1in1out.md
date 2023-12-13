@@ -6,7 +6,7 @@ I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
 - The MCP2515 module requires the following pins 2,10,11,12,and 13 a well as a 5 volt an 1 GND
 
-### The CBUS side will require the following pins
+### The CBUS pins
 
 - Pin 4 this will be for a green led representing SLim mode
 
@@ -14,7 +14,7 @@ I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
 - Pin 6 this is for a push button to switch the module from various conditions
 
-### The 1in1out requires a further 2 pins to be used.
+### Functional pins.
 
 - Pin 7 this will be used for triggering an event on the bus when the button is pressed or released.
 
