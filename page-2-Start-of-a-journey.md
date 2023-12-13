@@ -18,5 +18,7 @@ There are 3 examples that are available.
 
 - CBUS_long_message_example
 
+The documentation can be found [here.](https://github.com/MERG-DEV/CBUS2515)
+
 
 
