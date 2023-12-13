@@ -26,5 +26,7 @@ The first thing we see is the libraries being included.
 
 ![Screenshot 2023-12-13 082250](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/28c01a37-b254-49d0-8fe2-f62ffdb2ae25)
 
+As stated on the previous page if you install the CBUS2515 library within the Arduino IDE it will also install the dependency files required. The streaming library can be down loaded using the Arduino Library manager.
+
 
 
