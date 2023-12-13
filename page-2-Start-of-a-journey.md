@@ -6,7 +6,7 @@ The absence of my usual layout and hobbies provided an ideal opportunity to enga
 
 The learning of Can can be found [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano)
 
-Having looked at various source on the internet for some tips. I experimented with the Arduino mcp_can library. Once I felt I had enough experience I started to look at the example sketches that are provided with the Arduino IDE CBUS2515 library by Duncan Greenwood.
+Having looked at various source on the internet for some tips. I experimented with the Arduino mcp_can library. Once I felt I had enough experience I started to look at the example sketches that are provided with the Arduino IDE CBUS2515 library by Duncan Greenwood. In the Arduino IDE please install the CBUS2515 library
 
 # CBUS2515 library 
 
