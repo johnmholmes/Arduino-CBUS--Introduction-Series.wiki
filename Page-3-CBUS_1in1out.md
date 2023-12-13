@@ -32,5 +32,9 @@ As stated on the previous page if you install the CBUS2515 library within the Ar
 
 -CBUSswitch.h I have questioned this library as in normal sketches this would throw up an error as the actual library is CBUSSwitch.h, Having looked at the other libraries It seems this is fixed by the CBUS2515 calling for the correct file.
 
+-This does get picked up by the Arduino IDE if you have the preference setup to show all errors including verbose.
+
+![Screenshot 2023-12-13 113837](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/41d2dc6c-847b-4713-a527-e283ca828b0d)
+
 
 
