@@ -8,6 +8,8 @@ The learning of Can can be found [here.](https://github.com/johnmholmes/YouTube-
 
 Having looked at various source on the internet for some tips. I experimented with the Arduino mcp_can library. Once I felt I had enough experience I started to look at the example sketches that are provided with the Arduino IDE CBUS2515 library by Duncan Greenwood. In the Arduino IDE please install the CBUS2515 library
 
+-If you take a look at this short video it shows the setup [here.](7KzJbrHYHvM)
+
 # CBUS2515 library 
 
 -The library at the start of my journey is at 1.1.19 
