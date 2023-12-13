@@ -22,11 +22,15 @@ I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
 ### The Sketch
 
-The first thing we see is the libraries being included.
+While this sketch is designed for little knowledge of how the code works and to use other programs to add functionality, I prefer to understand certain things of the sketches I use in case errors crop up.
+
+### Libraries 
 
 ![Screenshot 2023-12-13 082250](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/28c01a37-b254-49d0-8fe2-f62ffdb2ae25)
 
 As stated on the previous page if you install the CBUS2515 library within the Arduino IDE it will also install the dependency files required. The streaming library can be down loaded using the Arduino Library manager.
+
+-CBUSswitch.h I have questioned this library as in normal sketches this would throw up an error as the actual library is CBUSSwitch.h, Having looked at the other libraries It seems this is fixed by the CBUS2515 calling for the correct file.
 
 
 
