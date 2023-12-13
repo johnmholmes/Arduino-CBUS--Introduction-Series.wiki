@@ -20,3 +20,11 @@ I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
 - Pin 8 this will have an led to show when an event is received on the bus that the module has been taught to respond to.
 
+### The Sketch
+
+The first thing we see is the libraries being included.
+
+![Screenshot 2023-12-13 082250](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/28c01a37-b254-49d0-8fe2-f62ffdb2ae25)
+
+
+
