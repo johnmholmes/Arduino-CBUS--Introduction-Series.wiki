@@ -26,7 +26,7 @@ While this sketch has been designed for the user, to need very little knowledge 
 
 I personally prefer to understand how certain aspects of any sketch works before I use them, in case errors crop up during the testing stages.
 
-- There is a need for users to be prepared to change certain parts of the sketch depending on the Arduino they choose to use or the MCP2515 module frequency. In my case the board has a 8 megahertz crystal installed. The sketch has a default value set at 16 megahertz due to the kit design using this size of crystal.
+- There is a need for users to be prepared to change certain parts of the sketch depending on the Arduino they choose to use or the MCP2515 module frequency. In my case the board has a 8 megahertz crystal installed. The sketch has a default value set at 16 megahertz due to the kit design, using this size of crystal.
 
 ### Libraries 
 
