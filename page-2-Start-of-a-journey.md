@@ -28,5 +28,9 @@ The documentation for the library can be found [here.](https://github.com/MERG-D
 
 -The has been updates to some of the library dependencies to fix some issues.
 
+-You will also need 2 other 3rd party libraries to be able to follow along with the examples. ACAN2515 and Streaming
+
+With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, Full Layout implementation Model (FLiM) compliant module
+
 
 
