@@ -8,7 +8,9 @@ The learning of Can can be found [here.](https://github.com/johnmholmes/YouTube-
 
 Having looked at various source on the internet for some tips. I experimented with the Arduino mcp_can library. Once I felt I had enough experience I started to look at the example sketches that are provided with the Arduino IDE CBUS2515 library by Duncan Greenwood.
 
-# CBUS2515 library examples
+# CBUS2515 library 
+
+-The library at the start of my journey is at 1.1.19 
 
 There are 3 examples that are available.
 
@@ -19,6 +21,12 @@ There are 3 examples that are available.
 - CBUS_long_message_example
 
 The documentation for the library can be found [here.](https://github.com/MERG-DEV/CBUS2515)
+
+-Examples have been stable since last year
+
+-The example documentation has not been edited in the last 2 years.
+
+-The has been updates to some of the library dependencies to fix some issues.
 
 
 
