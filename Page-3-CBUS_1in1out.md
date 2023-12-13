@@ -22,9 +22,9 @@ I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
 ### The Sketch
 
-While this sketch has been designed for the user to need little knowledge of how the sketch works, it is planned for the users to use other programs to add functionality to the CBUS module, 
+While this sketch has been designed for the user, to need little knowledge of how the sketch works, as it is planned for the users to use other programs to add functionality to the CBUS module, 
 
-I personally prefer to understand how certain aspects of any sketch works before I use them in case errors crop up during the testing stages.
+I personally prefer to understand how certain aspects of any sketch works before I use them, in case errors crop up during the testing stages.
 
 ### Libraries 
 
