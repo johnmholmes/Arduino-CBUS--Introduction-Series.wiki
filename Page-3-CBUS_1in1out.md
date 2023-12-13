@@ -22,7 +22,7 @@ I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
 ### The Sketch
 
-While this sketch is designed for little knowledge of how the code works and to use other programs to add functionality, I prefer to understand certain things of the sketches I use in case errors crop up.
+While this sketch is designed for little knowledge of how the code works, and users to use other programs to add functionality to the module, I personally prefer to understand certain aspects of any sketches I use in case errors crop up.
 
 ### Libraries 
 
