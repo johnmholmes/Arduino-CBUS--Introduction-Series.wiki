@@ -8,5 +8,5 @@ Page 1 [Arduino CBUS® Overview](https://github.com/johnmholmes/Arduino-CBUS--In
 
 Page 2 [Start of the journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/page-2-Start-of-a-journey) Start of a journey & CBUS2515 library
 
-Page 3 [CBUS1in1out](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-3-CBUS_1in1out) Details the requirements to use this sketch.
+Page 3 [CBUS1in1out](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-3-CBUS_1in1out) The CBUS pins, Functional pins, The Sketch, & Libraries
 
