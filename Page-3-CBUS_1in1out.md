@@ -2,7 +2,7 @@ Using the example from the Arduino IDE the CBUS_1in1out is a good place to start
 
 I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
-![Screenshot 2023-12-13 081814](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/e11e06a4-6f39-45eb-b1dc-49bc46574bcf)
+![Screenshot 2023-12-14 092740](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/7a373290-6cd2-496a-936c-7bd7908ed617)
 
 - The MCP2515 module requires the following pins 2,10,11,12,and 13 a well as a 5 volt an 1 GND
 
@@ -12,7 +12,7 @@ I will be using a Arduino Nano and a MCP2515 module for the demonstration
 
 - Pin 5 this will be for a yellow led representing Flim mode
 
-- Pin 6 this is for a push button to switch the module from various conditions
+- Pin 6 this is for a push button to switch the module from various conditions set active low.
 
 ### Functional pins.
 
