@@ -2,6 +2,8 @@
 
 The project will be split into various sections and the Wiki is a good tool for doing this. The home page will just be an index of the pages with limited information on it.
 
+You can also use the drop down page section to the right to go to particular sections of a page.
+
 Page 1 [Arduino CBUS® Overview](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-1-Arduino-Cbus%C2%AE-Overview) 
 
 Page 2 [Start of the journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/page-2-Start-of-a-journey)
