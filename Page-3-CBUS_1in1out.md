@@ -34,9 +34,9 @@ I personally prefer to understand how certain aspects of any sketch works before
 
 As stated on the previous page if you install the CBUS2515 library within the Arduino IDE it will also install the dependency files required. The streaming library can be down loaded using the Arduino Library manager.
 
--CBUSswitch.h I have questioned this library as in normal sketches this would throw up an error as the actual library is CBUSSwitch.h, Having looked at the other libraries It seems this is fixed by the CBUS2515 calling for the correct file.
+- CBUSswitch.h I have questioned this library as in normal sketches this would throw up an error as the actual library is CBUSSwitch.h, Having looked at the other libraries It seems this is fixed by the CBUS2515 calling for the correct file.
 
--This does get picked up by the Arduino IDE if you have the preference setup to show all errors including verbose.
+- This does get picked up by the Arduino IDE if you have the preference setup to show all errors including verbose.
 
 ![Screenshot 2023-12-13 113837](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/41d2dc6c-847b-4713-a527-e283ca828b0d)
 
