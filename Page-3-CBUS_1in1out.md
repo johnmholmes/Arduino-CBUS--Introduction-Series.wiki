@@ -60,3 +60,12 @@ This screen grab shows some of the test results in the serial monitor.
 
 ![Screenshot 2023-12-14 121456](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/176cb68c-a83b-4c05-94ce-c6fcc6b27ff6)
 
+# Next stage of testing
+
+The next stage of testing you will need a USB4 kit from MERG, so we can connect a windows pc to the can bus network. There maybe other options for doing this, however at this stage I am not aware of them. more details can be found [here.](https://www.merg.org.uk/resources/cbus) with the membership and the kit and postage you will be in for about £40.
+
+- You can download a program called FCU to help configuring the modules. This will only work on a windows based machine.
+
+- Alternatively you will need to download JMRI so you can use the MERG node manager.
+
+I will be looking at both methods, but not sure which I will show first.
