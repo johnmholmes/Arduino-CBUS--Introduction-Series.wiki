@@ -36,6 +36,8 @@ This sketch is a good starting point for a simple CBUS module to send out a CBUS
 
 As stated on the previous page if you install the CBUS2515 library within the Arduino IDE it will also install the dependency files required. The streaming library can be downloaded using the Arduino Library manager.
 
+- CBUSswitch.h , CBUSLED.h. and CBUSconfig.h while they are included here they could be left out of the sketch, as they are automatically called up by including CBUS2515. However the author prefers to have them included in case they ever get removed from the dependencies of that library.
+
 ### CBUSswitch.h 
 
 I have questioned this library as in normal sketches this would throw up an error as the actual library is CBUSSwitch.h, Having looked at the other libraries It seems this is fixed by the CBUS2515 calling for the correct file.
