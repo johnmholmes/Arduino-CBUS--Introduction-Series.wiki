@@ -34,5 +34,11 @@ The documentation for the library can be found [here.](https://github.com/MERG-D
 
 With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, (FLiM) Full Layout implementation Model compliant module
 
+### Cbus Basic Information
+
+To be able to work with CBUS you need to understand a few terms you will come across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
+
+- SLiM stands for (simple, layout, implementation, model) One of the starting criteria for CBUS was the ability to set up and use the system without any need for a PC or any similar configuration device using the CBUS itself. Configuration was to be entirely manual using switches on the modules. This use of CBUS modules is called SLiM..
+
 
 
