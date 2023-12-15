@@ -1,1 +1,1 @@
-# FCU
+# Using A PC to configure the module using MERG FCU windows based program.
