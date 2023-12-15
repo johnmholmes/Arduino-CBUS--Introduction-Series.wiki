@@ -1,6 +1,6 @@
 Using the example from the Arduino IDE the CBUS_1in1out is a good place to start my journey.
 
-I will be using a Arduino Nano and a MCP2515 module for the demonstration
+I will be using a Arduino Nano clone and a MCP2515 module for the demonstration.
 
 ![Screenshot 2023-12-14 092740](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/7a373290-6cd2-496a-936c-7bd7908ed617)
 
