@@ -63,7 +63,7 @@ There is a comprehensive set of OpCodes and
 numbers. These are a 16 bit range (1 to 65535) and would normally be allocated by the configuration
 software. Nodes (modules) can be given names linked to their NNs.
 
-- Node number of 00 00 is a special case reserved for SLliM consumer nodes and configuration software.
+- A Node number of 00 00 is a special case reserved for SLiM consumer nodes and configuration software.
 
 
 
