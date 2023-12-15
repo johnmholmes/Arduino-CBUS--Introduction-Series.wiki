@@ -69,3 +69,5 @@ The next stage of testing you will need a USB4 kit from MERG, so we can connect 
 - Alternatively you will need to download JMRI so you can use the MERG node manager.
 
 I will be looking at both methods, but not sure which I will show first.
+
+If you are planning on automation JMRI is a good way to go in my opinion, if you are planning only a simple layout the other can bus series I am working on maybe a better solution for you.
