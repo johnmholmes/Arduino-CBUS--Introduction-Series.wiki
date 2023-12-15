@@ -36,7 +36,7 @@ With all the libraries available you have a complete CBUS module using the Ardui
 
 # Cbus Basic Information
 
-To be able to work with CBUS you need to understand a few terms you will come across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
+To be able to work with CBUS I need to understand a few terms that I came across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
 
 
 ### SLiM
