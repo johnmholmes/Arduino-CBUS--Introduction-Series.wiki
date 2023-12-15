@@ -44,7 +44,7 @@ I have questioned this library as in normal sketches this would throw up an erro
 
 ![Screenshot 2023-12-13 113837](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/41d2dc6c-847b-4713-a527-e283ca828b0d)
 
-- The library set up any pin declared to use the usual pinMode(pin, OUTPUT_PULLUP) This library gets its value from line 173 moduleSwitch.setPin(7, LOW);
+- The library sets up any user pin declared to use the usual pinMode(pin, OUTPUT_PULLUP) This library gets its value from line 173 moduleSwitch.setPin(7, LOW);
 
 
 
