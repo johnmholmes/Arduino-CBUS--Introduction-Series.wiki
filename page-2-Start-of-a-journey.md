@@ -38,7 +38,33 @@ With all the libraries available you have a complete CBUS module using the Ardui
 
 To be able to work with CBUS you need to understand a few terms you will come across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
 
-- SLiM stands for (simple, layout, implementation, model) One of the starting criteria for CBUS was the ability to set up and use the system without any need for a PC or any similar configuration device using the CBUS itself. Configuration was to be entirely manual using switches on the modules. This use of CBUS modules is called SLiM..
+
+### SLiM
+
+- SLiM stands for (simple, layout, implementation, model) One of the starting criteria for CBUS was the ability to set up and use the system without any need for a PC or any similar configuration device using the CBUS itself. Configuration was to be entirely manual using switches on the modules. This use of CBUS modules is called SLiM.
+
+- Even though are units conform to the CBUS way of doing things, we do not use any dip switches for teaching the units we work in FLiM mode.
+
+### FLiM
+ 
+- The FLiM scheme relies on the use of a PC or similar configuration tool for setting up and teaching the
+modules. It has more comprehensive capabilities than SLiM.
+
+- It can operate in either the Producer / Consumer (long event) mode, the ‘addressed’ or short event mode or any
+combination of both.
+
+- Although initial configuration requires a PC tool, subsequent operation doesn’t need a PC to be involved.
+(CBUS has no ‘node manager’ requirement)
+There is a comprehensive set of OpCodes and
+
+- including the ability to read back all settings to a file for subsequent reinstatement if required. 
+
+- As all nodes need to accessed by the configuration tool, both producers and consumers must have node
+numbers. These are a 16 bit range (1 to 65535) and would normally be allocated by the configuration
+software. Nodes (modules) can be given names linked to their NNs.
+
+- Node number of 00 00 is a special case reserved for SLliM consumer nodes and configuration software.
+
 
 
 
