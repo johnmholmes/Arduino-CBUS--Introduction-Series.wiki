@@ -54,5 +54,7 @@ I have released a 4 minute video to cover some of the basics of the sketch and a
 
 - [Arduino CBUS ® part 4 Arduino Nano 1 In 1 Out Example Part 1](https://youtu.be/BWEl5dWNB-o)
 
+This screen grab shows some of the test results in the serial monitor.
 
+![Screenshot 2023-12-14 121456](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/176cb68c-a83b-4c05-94ce-c6fcc6b27ff6)
 
