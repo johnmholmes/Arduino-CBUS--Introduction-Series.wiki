@@ -24,7 +24,9 @@ I am using a Arduino Nano clone and shield from [here.](https://www.aliexpress.c
 
 This sketch is a good starting point for a simple CBUS module to send out a CBUS event when pin 7 state changes, and to react when an event taught to the module will change the state of an LED on pin 8.
 
-- There is a need for users to be prepared to change certain parts of the sketch depending on the Arduino they choose to use or the MCP2515 module frequency. In my case the board has a 8 megahertz crystal installed. The sketch has a default value set at 16 megahertz due to the kit design, using this size of crystal.
+- There is a need for users to be prepared to change certain parts of the sketch, depending on the Arduino they use, and if they want to use different pins for the user items. In my case the Can board has a 8 megahertz crystal installed. The sketch has a default value set at 16 megahertz due to the kit design possibly using a 16 megahertz crystal.
+
+- Line 152 change to CBUS.setOscFreq(8000000UL);
 
 - The plan is the user will not need to worry about learning the basics of C++ programming, as they will use tools they will be already use to using, I E the FCU or JMRI node manager.
 
