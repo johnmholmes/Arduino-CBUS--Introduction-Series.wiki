@@ -48,5 +48,11 @@ I have questioned this library as in normal sketches this would throw up an erro
 
 - The library sets up any user pin declared to use the usual pinMode(pin, OUTPUT_PULLUP) This library gets its value from line 173 moduleSwitch.setPin(7, LOW);
 
+### Video 4 Sketch Introduction
+
+I have released a 4 minute video to cover some of the basics of the sketch and a few basic test that can be carried out once uploaded to the Arduino Nano.
+
+- [Arduino CBUS ® part 4 Arduino Nano 1 In 1 Out Example Part 1](https://youtu.be/BWEl5dWNB-o)
+
 
 
