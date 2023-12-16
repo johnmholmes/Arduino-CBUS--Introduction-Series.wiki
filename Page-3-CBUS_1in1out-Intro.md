@@ -71,3 +71,7 @@ The next stage of testing you will need a USB4 kit from MERG, so we can connect 
 I will be looking at both methods, but not sure which I will show first.
 
 If you are planning on automation JMRI is a good way to go in my opinion, if you are planning only a simple layout the other can bus series I am working on maybe a better solution for you.
+
+For configuration with JMRI see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-1in1out-Configuration-JMRI)
+
+For configuration with MERG FCU see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-configuration-FCU)
