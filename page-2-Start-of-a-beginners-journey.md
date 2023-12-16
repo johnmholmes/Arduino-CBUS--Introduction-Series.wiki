@@ -87,6 +87,10 @@ I am slowly finding my way around the various opcodes here are Mnemonic and hex 
 
 - ASOF short event hex 99
 
-### This page is a work in progress
+See example from JMRI using a turnout table and the CBUS monitor.
+
+![Screenshot 2023-12-16 142325](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/e682d15f-3a33-42eb-8bba-429f5584685d)
+
+# This page is a work in progress
 
 
