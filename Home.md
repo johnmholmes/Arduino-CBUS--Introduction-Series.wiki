@@ -10,7 +10,7 @@ Page 2 [Start of a beginners journey](https://github.com/johnmholmes/Arduino-CBU
 
 Page 3 [CBUS1in1out](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-3-CBUS_1in1out) The CBUS pins, Functional pins, The Sketch, & Libraries
 
-Page 4 [Configuration using JMRI](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-1in1out-Configuration-JMRI)
+Page 4 [1in1out Configuration JMRI](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-1in1out-Configuration-JMRI)
 
-Page 5 
+Page 5 [1in1out configuration FCU](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-configuration-FCU)
 
