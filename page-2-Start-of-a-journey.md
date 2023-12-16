@@ -67,7 +67,13 @@ software. Nodes (modules) can be given names linked to their NNs.
 
 ### Node Numbers
 
+- In CBUS we use node numbers rather than can IDs certain numbers have been earmarked for certain MERG kit modules, the suggestion is to avoid using anything below 255.
+
 ### Events
+
+- Long Events
+
+- Short Events
 
 ### Opcodes
 
