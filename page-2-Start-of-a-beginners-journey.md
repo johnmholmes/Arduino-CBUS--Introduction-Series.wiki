@@ -77,6 +77,16 @@ software. Nodes (modules) can be given names linked to their NNs.
 
 ### Opcodes
 
+I am slowly finding my way around the various opcodes here are Mnemonic and hex values.
+
+- ACON long event hex 90
+
+- ACOF long event hex 91
+
+- ASON short event hex 98
+
+- ASOF short event hex 99
+
 ### This page is a work in progress
 
 
