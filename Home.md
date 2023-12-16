@@ -6,7 +6,7 @@ You can also use the drop down page section to the right to go to particular sec
 
 Page 1 [Arduino CBUS® Overview](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-1-Arduino-Cbus%C2%AE-Overview) Arduino CBUS® Overview & Why my change of plan.
 
-Page 2 [Start of the journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/page-2-Start-of-a-journey) Start of a journey & CBUS2515 library
+Page 2 [Start of a beginners journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/page-2-Start-of-a-beginners-journey) Start of a journey & CBUS2515 library
 
 Page 3 [CBUS1in1out](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-3-CBUS_1in1out) The CBUS pins, Functional pins, The Sketch, & Libraries
 
