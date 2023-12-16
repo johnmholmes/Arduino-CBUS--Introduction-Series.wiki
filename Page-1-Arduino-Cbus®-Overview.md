@@ -20,3 +20,5 @@ This change of thought was driven by the first hand experience of witnessing the
 
 -In part 2 I show the libraries we will be using [here.](https://youtu.be/K-FWeMZ2L4c)
 
+While my current layout has a two wire RS485 bus using the CMRI protocol, this can be swapped over very easily if I want to.
+
