@@ -46,6 +46,8 @@ CBUS guarantees that each frame-header is unique by including a unique-identifie
 
 - The 5 to 11 are used for the Can ID in CBUS
 
+`0000xxxxxxx would be the highest priority message then it would depend on the Node Number xxxxxxx used.`
+
 
 To be able to work with CBUS I needed to understand a few terms that I came across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
 
