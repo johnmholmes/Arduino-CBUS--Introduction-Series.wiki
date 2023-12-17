@@ -44,7 +44,7 @@ CBUS guarantees that each frame-header is unique by including a unique-identifie
 
 - The 3rd & 4th bits are know as the minor priority bits, This has 4 possible values, 0 = High access, 1 = Above Normal access, 2 = Normal access, and 3 = Low access. So 00 =High access, 01 = Above Normal access, 10 = Normal access, and 11 = Low access.
 
-- The 5 to 10 are used for the Can ID in CBUS
+- The 5 to 11 are used for the Can ID in CBUS
 
 
 To be able to work with CBUS I needed to understand a few terms that I came across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
