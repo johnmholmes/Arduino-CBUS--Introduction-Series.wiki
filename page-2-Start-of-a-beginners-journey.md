@@ -35,6 +35,12 @@ The documentation for the library can be found [here.](https://github.com/MERG-D
 With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, (FLiM) Full Layout implementation Model compliant module
 
 # Cbus Basic Information
+CBUS uses the 11 bit CAN ID differently to normal CAN bus system.
+
+### 11 bit Can ID
+`[<MjPri><MinPri><ID>] <Opcode><Dat0> ..<DatN>`
+
+- The first two bits are know as the major priority bits, this has 3 possible values 0 = Emergency priority, 1 = High priority, and 2 = Normal priority. So for an emergency the first two bits would be 00, High = 01, Normal = 10
 
 To be able to work with CBUS I need to understand a few terms that I came across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
 
