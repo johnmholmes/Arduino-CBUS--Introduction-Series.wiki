@@ -40,7 +40,7 @@ CBUS guarantees that each frame-header is unique by including a unique-identifie
 ### 11 bit Can ID
 `[<MjPri><MinPri><ID>] <Opcode><Dat0> ..<DatN>`
 
-- The first two bits are know as the major priority bits, this has 3 possible values, 0 = Emergency priority, 1 = High priority, and 2 = Normal priority. So for an emergency the first two bits would be 00, High = 01, Normal = 10
+- The first two bits are know as the major priority bits, this has 3 possible values, 0 = Emergency priority, 1 = High priority, and 2 = Normal priority. So for an Emergency the first two bits would be 00, High = 01, Normal = 10
 
 - The 3rd & 4th bits are know as the minor priority bits, This has 4 possible values, 0 = High access, 1 = Above Normal access, 2 = Normal access, and 3 = Low access. So 00 =High access, 01 = Above Normal access, 10 = Normal access, and 11 = Low access.
 
