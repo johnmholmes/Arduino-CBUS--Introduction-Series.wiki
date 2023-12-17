@@ -35,12 +35,17 @@ The documentation for the library can be found [here.](https://github.com/MERG-D
 With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, (FLiM) Full Layout implementation Model compliant module
 
 # Cbus Basic Information
-CBUS uses the 11 bit CAN ID differently to normal CAN bus system.
+CBUS guarantees that each frame-header is unique by including a unique-identifier in the header. Each CBUS module that uses CAN is assigned a unique identifier, called its CANID (as opposed to its node-number, NN). Each CANID is 7-bits, while a (standard) CAN header is 11-bits long, so CBUS uses the remaining 4 -bits as a message priority field. Since each module has a different CANID, and any one module can only send one frame, this guarantees each frame-header is unique.
 
 ### 11 bit Can ID
 `[<MjPri><MinPri><ID>] <Opcode><Dat0> ..<DatN>`
 
-- The first two bits are know as the major priority bits, this has 3 possible values 0 = Emergency priority, 1 = High priority, and 2 = Normal priority. So for an emergency the first two bits would be 00, High = 01, Normal = 10
+- The first two bits are know as the major priority bits, this has 3 possible values, 0 = Emergency priority, 1 = High priority, and 2 = Normal priority. So for an emergency the first two bits would be 00, High = 01, Normal = 10
+
+- The 3rd & 4th bits are know as the minor priority bits, This has 4 possible values, 0 = High access, 1 = Above Normal access, 2 = Normal access, and 3 = Low access. So 00 =High access, 01 = Above Normal access, 10 = Normal access, and 11 = Low access.
+
+- The 5 to 11 are used for the Can ID in CBUS
+
 
 To be able to work with CBUS I need to understand a few terms that I came across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
 
