@@ -74,6 +74,6 @@ If you are planning on automation JMRI is a good way to go in my opinion, if you
 
 MERG USB4 Unit see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-MERG-USB4)
 
-For configuration with JMRI see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-1in1out-Configuration-JMRI)
+For configuration with JMRI see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-Configuration-JMRI)
 
 For configuration with MERG FCU see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-configuration-FCU)
