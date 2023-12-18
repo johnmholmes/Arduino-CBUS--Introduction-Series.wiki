@@ -1,6 +1,8 @@
 # Project page index.
 
-Wiki last update 16/12/2023
+Wiki last update 18/12/2023
+
+I am totally new to CBUS® so this project is aimed at beginners who also want to use this LCB system for the layouts.
 
 The project will be split into various sections and the Wiki is a good tool for doing this. The home page will just be an index of the pages with limited information on it.
 
