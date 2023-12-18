@@ -35,6 +35,10 @@ The documentation for the library can be found [here.](https://github.com/MERG-D
 With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, (FLiM) Full Layout implementation Model compliant module
 
 # Cbus Basic Information
+
+CBUS was setup to us only 7 bit for the can ID as this allows for 128 modules on a bus which is more than the 110 recommended. the remain 4 bits are used for setting the priorities when the Can arbitration comes into play. This through me at first, and I am still looking into how they set these first 4 bits via the teaching of events. It seems the opcodes play a big part in this, this will become clearer in the next 2 weeks. 18/12/2023
+
+
 CBUS guarantees that each frame-header is unique by including a unique-identifier in the header. Each CBUS module that uses CAN is assigned a unique identifier, called its CANID (as opposed to its node-number, NN). Each CANID is 7-bits, while a (standard) CAN header is 11-bits long, so CBUS uses the remaining 4 -bits as a message priority field. Since each module has a different CANID, and any one module can only send one frame, this guarantees each frame-header is unique.
 
 ### 11 bit Can ID
