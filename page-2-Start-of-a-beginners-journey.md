@@ -95,7 +95,7 @@ software. Nodes (modules) can be given names linked to their NNs.
 ### Opcodes
 
 
-I am slowly finding my way around the various opcodes here are Mnemonic and hex values. more details can be found [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/files/13702257/CBUS.5.0.Rev.A1.specification.pdf)
+I am slowly finding my way around the various opcodes here are Mnemonic and hex values. more details can be found [here.] (https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/files/13702257/CBUS.5.0.Rev.A1.specification.pdf) or directly from cbus train controller [here.](https://github.com/cbus-traincontrol/cbus-traincontrol.github.io)
 
 - ACON long event hex 90
 
