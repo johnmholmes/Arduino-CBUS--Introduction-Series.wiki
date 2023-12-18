@@ -76,4 +76,4 @@ MERG USB4 Unit see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduc
 
 For configuration with JMRI see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-Configuration-JMRI)
 
-For configuration with MERG FCU see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-configuration-FCU)
+For configuration with MERG FCU see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-6-1in1out-configuration-FCU)
