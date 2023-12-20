@@ -12,6 +12,8 @@ To follow along with this guide you really need this kit from MERG.
 
 - The kit comes with a 4 page build instructions which needs to be followed.
 
+- The CANUSB4 has one USB port. This can be shared using the CBUS SERVER. This makes it possible to use e.g. JMRI and FCU from one CANUSB4.
+
 - I am limited to what I can show due to copywrite of the MERG documentation.
 
 ![Screenshot 2023-12-18 112008](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/8b7cbfe0-d81e-42bc-b6c0-dde62b6235e7)
