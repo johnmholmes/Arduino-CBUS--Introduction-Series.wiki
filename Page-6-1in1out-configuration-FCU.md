@@ -13,3 +13,5 @@ You will need to have access to the MERG wiki to be able to use this [link.](htt
 - If this is your first time installing the FCU software it should be straight forward.
 
 - If updating this could be problematic.
+
+### Setting Up First Node
