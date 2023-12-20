@@ -72,7 +72,7 @@ I will be looking at both methods, but not sure which I will show first.
 
 If you are planning on automation JMRI is a good way to go in my opinion, if you are planning only a simple layout the other can bus series I am working on maybe a better solution for you.
 
-MERG USB4 Unit see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-MERG-USB4)
+MERG CANUSB4 Unit see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-MERG-CANUSB4)
 
 For configuration with JMRI see [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-Configuration-JMRI)
 
