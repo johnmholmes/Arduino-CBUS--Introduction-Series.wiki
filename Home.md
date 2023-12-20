@@ -14,7 +14,7 @@ Page 2 [Start of a beginners journey](https://github.com/johnmholmes/Arduino-CBU
 
 Page 3 [CBUS1in1out](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-3-CBUS_1in1out) The CBUS pins, Functional pins, The Sketch, & Libraries
 
-Page 4 [MERG CANUSB4 Unit](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-MERG-USB4) The hardware required to connect a pc to a CBUS network.
+Page 4 [MERG CANUSB4 Unit](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-MERG-CANUSB4) The hardware required to connect a pc to a CBUS network.
 
 Page 5 [1in1out Configuration JMRI](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-Configuration-JMRI)
 
