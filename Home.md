@@ -1,6 +1,6 @@
 # Project page index.
 
-Wiki last update 18/12/2023
+Wiki last update 20/12/2023
 
 I am totally new to CBUS® so this project is aimed at beginners who also want to use this LCB system for the layouts.
 
