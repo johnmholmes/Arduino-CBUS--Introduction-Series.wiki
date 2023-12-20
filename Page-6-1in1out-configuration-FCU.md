@@ -11,5 +11,5 @@ You will need to have access to the MERG wiki to be able to use this [link.](htt
 - Once login is complete you need to go to the page and scroll down to the current release version.
 
 - If this is your first time installing the FCU software it should be straight forward.
-.
-- If updating this could be problematic
+
+- If updating this could be problematic.
