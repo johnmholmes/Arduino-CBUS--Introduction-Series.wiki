@@ -7,3 +7,7 @@ The FCU has its roots in the original work of Roger Healey, who played a pivotal
 To access the FCU software, membership with the MERG is a prerequisite, as the software is exclusively hosted on the MERG website. As a result, this documentation will focus solely on the usage of the software within this Wiki, omitting instructions for the installation process.
 
 You will need to have access to the MERG wiki to be able to use this [link.](https://www.merg.org.uk/merg_wiki/doku.php?id=cbus_flim:cbus_flim&s[]=fcu)
+
+- Once login is complete you need to go to the page and scroll down to the current release version.
+
+- If this is your first time installing the FCU software it should be straight forward.
