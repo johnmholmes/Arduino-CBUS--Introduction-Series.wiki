@@ -68,6 +68,7 @@ CBUS guarantees that each frame-header is unique by including a unique-identifie
 
 `0000xxxxxxx would be the highest priority message then it would depend on the can ID the sending unit used.`
 
+### JMRI Example
 
 This example is a screen grab from JMRI. As this has been assigned a can ID of 120 the last 7 bits will be 1111000
 ![Screenshot 2023-12-21 050809](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/bb0f3ed3-8819-42a8-aff2-f0e6f5afc0bd)
