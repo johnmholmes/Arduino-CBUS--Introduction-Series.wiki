@@ -48,25 +48,31 @@ CBUS guarantees that each frame-header is unique by including a unique-identifie
 
 - The first two bits are know as the major priority bits, this has 3 possible values, 
 
-  - 00 = Emergency priority. 
+  - 00 = Emergency priority 0. 
 
-  - 01 = High priority. 
+  - 01 = High priority 1. 
 
-  - 10 = Normal priority. 
+  - 10 = Normal priority 2. 
 
 - The 3rd & 4th bits are know as the minor priority bits, This has 4 possible values, 
 
-  - 00 = High access. 
+  - 00 = High access 0. 
 
-  - 01 = Above Normal access. 
+  - 01 = Above Normal access 1. 
 
-  - 10 = Normal access. 
+  - 10 = Normal access 2. 
   
-  - 11 = Low access.
+  - 11 = Low access 3.
 
 - The 5 to 11 are used for the Can ID in CBUS
 
-`0000xxxxxxx would be the highest priority message then it would depend on the Node Number xxxxxxx used.`
+`0000xxxxxxx would be the highest priority message then it would depend on the can ID the sending unit used.`
+
+
+This example is a screen grab from JMRI. As this has been assigned a can ID of 120 the last 7 bits will be 1111000
+![Screenshot 2023-12-21 050809](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/bb0f3ed3-8819-42a8-aff2-f0e6f5afc0bd)
+
+- So in the left hand window you will see the message sent was (5f8) followed by the Opcode of 99 which is a short event of ASOF the 4 bits on the right 07 D2 refers to it being an event from 2002. Show a unique can id was created which took in the major setting of 2 and the minor setting of 3 which when all 11 bits are added we have 10111111000 = 1528 decimal or hex  5f8
 
 
 To be able to work with CBUS I needed to understand a few terms that I came across which can be a little bit strange at first. Here is some of the jargon you will hear being bantered around by people who use it.
