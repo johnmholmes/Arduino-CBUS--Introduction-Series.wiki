@@ -12,7 +12,9 @@ Having looked at various source on the internet for some tips. I experimented wi
 
 # CBUS2515 library 
 
--The library at the start of my journey is at 1.1.19 
+- The library at the start of my journey is at 1.1.19
+
+- This may get a update in the near future to amend some minor issues.
 
 There are 3 examples that are available.
 
