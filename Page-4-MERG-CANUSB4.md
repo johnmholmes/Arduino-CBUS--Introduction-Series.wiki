@@ -26,4 +26,12 @@ While I will not go into details of the kit, LK2 in the picture is set to “12v
 
 This is preferable as if powered from the 12V it will “disconnect” from the computer when the 12V is interrupted and can “crash” the program as it loses the USB connection.
 
+- 12 volt I will not be connecting at all.
+
+- L choose a colour for your system and stick with it is my advice.
+
+- H As above.
+
+- 0v It is important to make sure you use a common ground between all modules.
+
 
