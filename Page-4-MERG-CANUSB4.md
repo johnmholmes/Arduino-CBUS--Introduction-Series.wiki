@@ -34,4 +34,6 @@ This is preferable as if powered from the 12V it will “disconnect” from the 
 
 - 0v It is important to make sure you use a common ground between all modules.
 
+### Test as Per instruction
 
+Once you have carried out the tests set out in the instructions we are ready to connect the CANUSB4 to either JMRI or the FCU.
