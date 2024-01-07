@@ -20,3 +20,5 @@ Page 5 [1in1out Configuration JMRI](https://github.com/johnmholmes/Arduino-CBUS-
 
 Page 6 [1in1out configuration FCU](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-6-1in1out-configuration-FCU)
 
+Page 7
+
