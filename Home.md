@@ -1,6 +1,6 @@
 # Project page index.
 
-Wiki last update 21/12/2023
+Wiki last update 7/1/2024
 
 I am totally new to CBUS® so this project is aimed at beginners who also want to use this LCB system for there layouts. It is nothing to do with MERG, and is my opinions only.
 
