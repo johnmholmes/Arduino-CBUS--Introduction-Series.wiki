@@ -16,7 +16,7 @@ Page 3 [MERG CANUSB4 Unit](https://github.com/johnmholmes/Arduino-CBUS--Introduc
 
 Page 4 [Testing the CANUSB4 In JMRI](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-04-Testing-the-CANUSB4-with-JMRI.) See video [https://youtu.be/Xz6XuaJ4QNAideo](https://youtu.be/Xz6XuaJ4QNA)
 
-Page 5 [The test boards}(https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-05-The-test-board)
+Page 5 [The test boards](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-05-The-test-board)
 
 
 
