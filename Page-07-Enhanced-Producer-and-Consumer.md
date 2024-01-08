@@ -1,0 +1,20 @@
+## Last edited 8/1/24
+
+### Overview
+
+I wanted to add some more events to the consumer node, this was to include having 3 different states for the LED pin 6, on the Arduino Nano.
+
+- This took a little bit of head scratching to get it to work.
+
+- First I tried using a simple delay function, this would not work.
+
+- Second I tried using Millis Function, again this was unsuccessful.
+
+- Third I tried using a for loop. This also failed.
+
+- Finally I settled for using Timer 1, which worked but need me to learn how to use them.
+
+### The sketch
+
+
+
