@@ -26,8 +26,11 @@ Here you can see the output from within JMRI CBUS console window.
 
 Here you can see the c bus message window, and it is showing the it is a message from c bus to JMRI.
 
+- Next you will see a time stamp for the message, and also that it is equal to, an off, and its E N or event number of 2
+
 ![Screenshot 2024-01-07 120748](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/bad80170-4a2a-4e6b-b8a2-b5c8f7419ae2)
 
-- Next you will see a time stamp for the message, and also that it is equal to, an off, and its E N or event number of 2
+- The next part you see is just a better description which can be turned on or of using the tick box at the bottom of the window.
+
 
 
