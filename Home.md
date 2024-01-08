@@ -10,15 +10,13 @@ You can also use the drop down page section to the right to go to particular sec
 
 Page 1 [Arduino CBUS® Overview](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-01-Arduino-Cbus%C2%AE-Overview) Arduino CBUS® Overview & Why my change of plan.
 
-Page 2 [Start of a beginners journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/page-2-Start-of-a-beginners-journey) A few basic pieces of information.
+Page 2 [Start of a beginners journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/page-02-Start-of-a-beginners-journey) A few basic pieces of information.
 
-Page 3 [CBUS1in1out](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-3-CBUS_1in1out-Intro) The CBUS pins, Functional pins, The Sketch, & Libraries
+Page 3 [MERG CANUSB4 Unit](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-03-MERG-CANUSB4) The hardware required to connect a pc to a CBUS network.
 
-Page 4 [MERG CANUSB4 Unit](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-4-MERG-CANUSB4) The hardware required to connect a pc to a CBUS network.
+Page 4 [Testing the CANUSB4 In JMRI](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-04-Testing-the-CANUSB4-with-JMRI.) See video [https://youtu.be/Xz6XuaJ4QNAideo](https://youtu.be/Xz6XuaJ4QNA)
 
-Page 5 [1in1out Configuration JMRI](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-5-1in1out-Configuration-JMRI)
 
-Page 6 [1in1out configuration FCU](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-6-1in1out-configuration-FCU)
 
-Page 7 [Testing the CANUSB4 In JMRI](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-7-Testing-the-CANUSB4-with-JMRI.) See video [https://youtu.be/Xz6XuaJ4QNAideo](https://youtu.be/Xz6XuaJ4QNA)
+
 
