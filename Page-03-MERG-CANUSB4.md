@@ -1,4 +1,6 @@
-# MERG CANUSB4 Unit
+## Last updated 8/1/24
+
+### MERG CANUSB4 Unit
 
 To follow along with this guide you really need this kit from MERG.
 
