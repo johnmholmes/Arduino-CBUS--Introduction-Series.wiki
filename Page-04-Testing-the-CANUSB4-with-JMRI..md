@@ -42,7 +42,7 @@ Here you can see the c bus message window, and it is showing the it is a message
 
 - We then see we have a can id of 2, being used. This may seem strange, as the 11 bit can header showed it's as 382. This is because, in the CBUS protocol, the first 4 prominent bits are used for the can arbitration. and the remaining 7 bits, are used to give you a choice of can id. The reason behind this, is that you can only really expect to have 110 modules, working on a bus. The 7 available bits allow for you have can id from 0 to 127.
 
-## Short message Opcode
+### Short message Opcode
 
 ![Screenshot 2024-01-07 200729](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/f0f6abeb-397f-427e-9fc2-ee8ee2df946e)
 
@@ -51,3 +51,13 @@ Here you can see the c bus message window, and it is showing the it is a message
 ![Screenshot 2024-01-07 201901](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/e86fea1a-04fe-4aa4-821a-635b5e413329)
 
 - I have highlighted here, that in short events, the last 4 digits, get called device numbers, but in long events they are called event numbers, JMRI seems to call them events numbers in the example I showed.
+
+### Sketch Used.
+
+![Screenshot 2024-01-07 202545](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/54f8154c-3e40-4ddd-8176-dc16577f6158)
+
+- Here is the sketch, I have written to test the CANUSB4, connected to JMRI. I have kept the sketch as simple as possible at this point. I am using the mcp_can library as seen in earlier can bus videos rather than the CBUS libraries.
+
+![Screenshot 2024-01-07 202608](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/f3009089-0d83-491c-bcbd-8a909f9bdd61)
+
+- Here you can see, the make up of the can frame, and the data part of the message. If you have any questions please feel free to leave a comment, or send an email to myself via the channel email address.  In the next video I will look at a consumer node to act on the events received. Thank you for watching.
