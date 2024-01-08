@@ -15,3 +15,19 @@ Here you can see the output from within JMRI CBUS console window.
 ![Screenshot 2024-01-07 113918](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/3788c23d-c791-4a05-a6e5-d3c8c0027657)
 
 - Here you can see, I have highlighted the actual can frame message received. In the brackets you see 382, this comes from the can 11 bit header, I will explain this in more details later.
+
+- The next two digit's, represent the c bus op code, and in this case 99 equals, as of, which is a short event off, and in the second message you see we have 98, which is equal to, as on, which is a short event on.
+
+- The next 4 digits, which are all zero, these get used in c bus to represent the node numbers, which can be used to help you identify which module is sending the events. In short messages we tend to just use event numbers to control things.
+
+- The final 4 digits, represent the event number in the message. so in this case, it is event 2 on the can bus. We can have a total of 65535 events by using just 4 different bits. this would look like FF FF instead of 00 02. which is shown in the hex format.
+
+### The CBUS message window
+
+Here you can see the c bus message window, and it is showing the it is a message from c bus to JMRI.
+
+![Screenshot 2024-01-07 120748](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/bad80170-4a2a-4e6b-b8a2-b5c8f7419ae2)
+
+- Next you will see a time stamp for the message, and also that it is equal to, an off, and its E N or event number of 2
+
+
