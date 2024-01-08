@@ -10,7 +10,7 @@ You can also use the drop down page section to the right to go to particular sec
 
 Page 1 [Arduino CBUS® Overview](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-01-Arduino-Cbus%C2%AE-Overview) Arduino CBUS® Overview & Why my change of plan.
 
-Page 2 [Start of a beginners journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/page-02-Start-of-a-beginners-journey) A few basic pieces of information.
+Page 2 [Start of a beginners journey](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-02-Start-of-a-beginners-journey) A few basic pieces of information.
 
 Page 3 [MERG CANUSB4 Unit](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-03-MERG-CANUSB4) The hardware required to connect a pc to a CBUS network.
 
