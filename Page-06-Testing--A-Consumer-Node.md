@@ -32,4 +32,4 @@ I have now added the sketch called can_led1_v1 to the example folder. This just 
 
 - This sketch works to give me some confidence I am going in the right direction with this protocol.
 
-- I will not show this in a video as I have already created a much better test which will be shown in a video in the near future.
+- I will not be showing this example at the moment in a video, as I am working on the next version already. 
