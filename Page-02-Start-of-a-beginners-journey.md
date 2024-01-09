@@ -46,6 +46,9 @@ CBUS was setup to use only 7 bit for the can ID out of the 11 bit header, as thi
 CBUS guarantees that each frame-header is unique by including a unique-identifier in the header. Each CBUS module that uses CAN is assigned a unique identifier, called its CANID (as opposed to its node-number, NN). Each CANID is 7-bits, while a (standard) CAN header is 11-bits long, so CBUS uses the remaining 4 -bits as a message priority field. Since each module has a different CANID, and any one module can only send one frame, this guarantees each frame-header is unique.
 
 ### 11 bit Can ID
+
+![Screenshot 2024-01-09 122905](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/d3e48e04-7955-4f5b-9dc3-2e68fdc31892)
+
 `[<MjPri><MinPri><ID>] <Opcode><Dat0> ..<DatN>`
 
 - The first two bits are know as the major priority bits, this has 3 possible values, 
