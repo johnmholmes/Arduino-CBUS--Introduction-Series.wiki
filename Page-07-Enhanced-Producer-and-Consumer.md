@@ -16,5 +16,14 @@ I wanted to add some more events to the consumer node, this was to include havin
 
 ### The sketch
 
+Here you can see the Cbus3_enet_producer.ino sketch
+
+- No changes to this section of the code.
+
+![Screenshot 2024-01-09 150804](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/6b329fc9-613d-40e8-9341-8e3113ec7ef4)
+
+- I have added the lines 38 to 43 to get the extra message data
+
+![Screenshot 2024-01-09 150827](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/09119847-fa6b-4c12-a24c-73671914284c)
 
 
