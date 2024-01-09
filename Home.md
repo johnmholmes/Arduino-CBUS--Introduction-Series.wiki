@@ -18,6 +18,8 @@ Page 4 [Testing the CANUSB4 In JMRI](https://github.com/johnmholmes/Arduino-CBUS
 
 Page 5 [The test board](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-05-The-test-board) Keeping it simple.
 
+Page 6[Testing a consumer node](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-06-Testing--A-Consumer-Node)
+
 
 
 
