@@ -14,7 +14,10 @@ I wanted to add some more events to the consumer node, this was to include havin
 
 - Finally I settled for using Timer 1, which worked but need me to learn how to use them.
 
-### The sketch
+## The sketches
+
+
+### The producer sketch
 
 Here you can see the Cbus3_enet_producer.ino sketch
 
@@ -25,5 +28,7 @@ Here you can see the Cbus3_enet_producer.ino sketch
 - I have added the lines 38 to 43 to get the extra message data
 
 ![Screenshot 2024-01-09 150827](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/09119847-fa6b-4c12-a24c-73671914284c)
+
+### The consumer sketch
 
 
