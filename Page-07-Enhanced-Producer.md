@@ -4,17 +4,7 @@
 
 I wanted to add some more events to the producer node, Then this would allow for more realistic testing to take place with the consumer node.
 
-- This was to include having 3 different states for the LED pin 6, on the Arduino Nano.
-
-- This took a little bit of head scratching to get it to work.
-
-- First I tried using a simple delay function, this would not work.
-
-- Second I tried using Millis Function, again this was unsuccessful.
-
-- Third I tried using a for loop. This also failed.
-
-- Finally I settled for using Timer 1, which worked but need me to learn how to use them.
+- Only required minor changes to the sketch to achieve this
 
 ## The sketches
 
@@ -33,6 +23,6 @@ Here you can see the Cbus3_enet_producer.ino sketch.
 
 ![Screenshot 2024-01-09 150827](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/09119847-fa6b-4c12-a24c-73671914284c)
 
-### The consumer sketch
+
 
 
