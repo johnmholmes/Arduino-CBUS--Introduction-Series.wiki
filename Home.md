@@ -22,5 +22,7 @@ Page 6 [Testing a consumer node](https://github.com/johnmholmes/Arduino-CBUS--In
 
 Page 7 [Enhanced Producer Node](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-07-Enhanced-Producer)
 
+Page 8 [Enhanced Consumer Node](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-08-Enhanced-Consumer-Node)
+
 
 
