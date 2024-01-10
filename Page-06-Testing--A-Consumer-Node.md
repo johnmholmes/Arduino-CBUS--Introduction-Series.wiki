@@ -1,4 +1,4 @@
-## Last updated 8/1/24
+## Last updated 10/1/24
 
 ### Overview
 
@@ -32,4 +32,4 @@ I have now added the sketch called can_led1_v1 to the example folder. This just 
 
 - This sketch works to give me some confidence I am going in the right direction with this protocol.
 
-- I will not be showing this example at the moment in a video, as I am working on the next version already. 
+- The video is number 7 in the series https://youtu.be/pcWfzMwQoWQ
