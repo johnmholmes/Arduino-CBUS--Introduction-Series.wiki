@@ -20,7 +20,7 @@ Page 5 [The test board](https://github.com/johnmholmes/Arduino-CBUS--Introductio
 
 Page 6[Testing a consumer node](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-06-Testing--A-Consumer-Node)
 
-
+Page 7[Enhanced Producer Node](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-07-Enhanced-Producer)
 
 
 
