@@ -1,8 +1,10 @@
-## Last edited 8/1/24
+## Last edited 10/1/24
 
 ### Overview
 
-I wanted to add some more events to the consumer node, this was to include having 3 different states for the LED pin 6, on the Arduino Nano.
+I wanted to add some more events to the producer node, Then this would allow for more realistic testing to take place with the consumer node.
+
+- This was to include having 3 different states for the LED pin 6, on the Arduino Nano.
 
 - This took a little bit of head scratching to get it to work.
 
