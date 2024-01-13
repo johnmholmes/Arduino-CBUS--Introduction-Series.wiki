@@ -1,10 +1,16 @@
 # Project page index.
 
-## Wiki last update 9/1/2024
+## Wiki last update 13/1/2024
 
 I am totally new to CBUS® so this project is aimed at beginners who also want to use this LCB system for there layouts. It is nothing to do with MERG, and is my opinions only.
 
 The project will be split into various sections and the Wiki is a good tool for doing this. The home page will just be an index of the pages with limited information on it.
+
+I have now decided to take two approaches to this project.
+
+- To show how you could CBUS® by hard coding the Arduino units.
+
+- Using the MERG CBUS approach for teaching the units how to react to messages on the bus.
 
 You can also use the drop down page section to the right to go to particular sections of a page.
 
