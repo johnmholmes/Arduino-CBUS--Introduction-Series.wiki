@@ -1,6 +1,6 @@
-## Last updated 9/1/24
+## Last updated 13/1/24
 
-My journey into the realm of Arduino, Can bus, and eventually CBUS began during a vacation, away from my layout and hobbies. Fuelled by a desire to keep my mind active and explore new problem solving approaches, I took advantage of having access to a laptop and a pair of Arduino Nanos. Eager to dive into the world of Can bus, I purchased five MCP2515 modules to start my exploration.
+My journey into the realm of Arduino, Can bus, and eventually CBUS began during a vacation, away from my layout and hobbies. Fueled by a desire to keep my mind active and explore new problem solving approaches, I took advantage of having access to a laptop and a pair of Arduino Nano's. Eager to dive into the world of Can bus, I purchased five MCP2515 modules to start my exploration.
 
 Choosing to delve into the Can bus system initially was a deliberate decision. I aimed to establish a foundational understanding of this system before venturing into CBUS, given that CBUS is intricately built around the Can bus system. This sequential approach allowed me to grasp the basics, laying a solid groundwork for my eventual exploration into the more specialized CBUS protocol.
 
@@ -28,13 +28,13 @@ There are 3 examples that are available.
 
 The documentation for the library can be found [here.](https://github.com/MERG-DEV/CBUS2515)
 
--Examples have been stable since last year
+- Examples have been stable since last year
 
--The example documentation has not been edited in the last 2 years.
+- The example documentation has not been edited in the last 2 years.
 
--The has been updates to some of the library dependencies to fix some issues.
+- The has been updates to some of the library dependencies to fix some issues.
 
--You will also need 2 other 3rd party libraries to be able to follow along with the examples. ACAN2515 and Streaming
+- You will also need 2 other 3rd party libraries to be able to follow along with the examples. ACAN2515 and Streaming
 
 With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, (FLiM) Full Layout implementation Model compliant module
 
@@ -43,7 +43,7 @@ With all the libraries available you have a complete CBUS module using the Ardui
 CBUS was setup to use only 7 bit for the can ID out of the 11 bit header, as this allows for 128 modules on a bus which is more than the 110 recommended. the remain 4 bits are used for setting the priorities when the Can arbitration comes into play. This through me at first, and I am still looking into how they set these first 4 bits via the teaching of events. It seems the opcodes play a big part in this, this will become clearer in the next 2 weeks. 18/12/2023
 
 
-CBUS guarantees that each frame-header is unique by including a unique-identifier in the header. Each CBUS module that uses CAN is assigned a unique identifier, called its CANID (as opposed to its node-number, NN). Each CANID is 7-bits, while a (standard) CAN header is 11-bits long, so CBUS uses the remaining 4 -bits as a message priority field. Since each module has a different CANID, and any one module can only send one frame, this guarantees each frame-header is unique.
+CBUS guarantees that each frame-header is unique by including a unique-identifier in the header. Each CBUS module that uses CAN is assigned a unique identifier, called its CAN ID (as opposed to its node-number, NN). Each CAN ID is 7-bits, while a (standard) CAN header is 11-bits long, so CBUS uses the remaining 4 -bits as a message priority field. Since each module has a different CAN ID, and any one module can only send one frame, this guarantees each frame-header is unique.
 
 ### 11 bit Can ID
 
