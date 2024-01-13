@@ -8,9 +8,9 @@ The project will be split into various sections and the Wiki is a good tool for 
 
 I have now decided to take two approaches to this project.
 
-- To show how you could CBUS® by hard coding the Arduino units.
+- To show how you could use CBUS® protocol by hard coding the Arduino units.
 
-- Using the MERG CBUS approach for teaching the units how to react to messages on the bus.
+- Or using the MERG CBUS approach for teaching the units how to react to messages on the bus.
 
 You can also use the drop down page section to the right to go to particular sections of a page.
 
