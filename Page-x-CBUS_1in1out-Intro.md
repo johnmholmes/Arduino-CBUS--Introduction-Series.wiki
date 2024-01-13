@@ -1,3 +1,5 @@
+## Last updated 13/1/24
+
 Using the example from the Arduino IDE the CBUS_1in1out is a good place to start my journey.
 
 I am using a Arduino Nano clone and shield from [here.](https://www.aliexpress.com/item/1005005389077116.html?spm=a2g0o.productlist.main.69.70c46a9dAL2u4O&algo_pvid=3c2365ac-5341-4dbb-ac49-605a41d14f75&aem_p4p_detail=20231214203450934389565532430000893263&algo_exp_id=3c2365ac-5341-4dbb-ac49-605a41d14f75-34&pdp_npi=4%40dis%21GBP%211.73%210.87%21%21%212.14%21%21%402103081017026148906272055ea6f2%2112000032852433521%21sea%21UK%214596211013%21AB&curPageLogUid=ieMhN62fcRus&search_p4p_id=20231214203450934389565532430000893263_8) and a MCP2515 module from [here.](https://www.aliexpress.com/item/1005005275692318.html?spm=a2g0o.productlist.main.1.26ea3404MHuDWL&algo_pvid=31a9a48c-545a-4c8c-9619-fbd5d30756ee&algo_exp_id=31a9a48c-545a-4c8c-9619-fbd5d30756ee-0&pdp_npi=4%40dis%21GBP%210.82%210.72%21%21%211.02%21%21%402103244817026154284756198efbd9%2112000036214841342%21sea%21UK%214596211013%21AB&curPageLogUid=UxdgqNnSCPtE) for the demonstration.
