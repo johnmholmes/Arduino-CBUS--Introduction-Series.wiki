@@ -12,9 +12,9 @@ I initially delved into CBUS around two to three years ago but found it too comp
 
 # Why my change of plans.
 
-After a visit to Chester Cathedral to see Peter Waterman’s layout 'Making Tracks 2' and engaging in conversations with various members operating the layout, I experienced a transformative shift in my perspective. It came to my attention that a significant portion of the layout was being efficiently controlled using Arduinos running the Can bus system. This revelation reignited my interest in exploring the use of the Arduino CBUS protocol, a topic that had been discussed within MERG groups.
+After a visit to Chester Cathedral to see Peter Waterman’s layout 'Making Tracks 2' and engaging in conversations with various members operating the layout, I experienced a transformative shift in my perspective. It came to my attention that a significant portion of the layout was being efficiently controlled using Arduino;s running the Can bus system. This revelation reignited my interest in exploring the use of the CBUS protocol using Arduino's, a topic that had been discussed within MERG groups.
 
-This newfound insight prompted a reconsideration of my initial decision to steer away from CBUS. The practical application of Arduinos in a complex layout like 'Making Tracks 2' showcased the protocol's capabilities. Intrigued by the seamless integration of Arduinos and the Can bus system in controlling diverse aspects of the layout, I decided to revisit and delve deeper into the Arduino CBUS protocol, opening up new possibilities for my own projects.
+This newfound insight prompted a reconsideration of my initial decision to steer away from CBUS. The practical application of Arduino;s in a complex layout like 'Making Tracks 2' showcased the protocol's capabilities. Intrigued by the seamless integration of Arduinos and the Can bus system in controlling diverse aspects of the layout, I decided to revisit and delve deeper into the Arduino CBUS libraries, opening up new possibilities for my own projects.
 
 This change of thought was driven by the first hand experience of witnessing the success and efficiency of Arduino-based control systems, ultimately inspiring a revaluation of my earlier reservations about the CBUS protocol."
 
