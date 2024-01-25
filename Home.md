@@ -1,6 +1,6 @@
 # Project page index.
 
-## Wiki last update 13/1/2024
+## Wiki last update 25/1/2024
 
 I am totally new to CBUS® so this project is aimed at beginners who also want to use this LCB system for there layouts. It is nothing to do with MERG, and is my opinions only.
 
@@ -29,6 +29,8 @@ Page 6 [Testing a consumer node](https://github.com/johnmholmes/Arduino-CBUS--In
 Page 7 [Enhanced Producer Node](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-07-Enhanced-Producer)
 
 Page 8 [Enhanced Consumer Node](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-08-Enhanced-Consumer-Node)
+
+## New repository created for [CANmINnOUT](https://github.com/johnmholmes/CANmINnOUT) this a great example which I felt needed its own page.
 
 
 
