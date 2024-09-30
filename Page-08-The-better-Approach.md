@@ -1,0 +1,27 @@
+Page updated 30/9/24
+
+## Introduction
+
+- This fork is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch creators.
+
+- To assist people who have dyslexia and struggle with complicated documentation, I create short videos to try to show the different steps required.
+
+- To help member of MERG, who find it very difficult to solder up the various MERG kits. By offering them an affordable alternative to use CBUS. Which was Martins original way of doing things before the MERG kit 110 was produced.
+
+- The sketch remains the copy write of the original creators, and should if used give them the credit as required by the license granted.
+
+- The original documentation is excellent I will be just be showing some of the setup with FCU and JMRI, This is for my own benefit, as I am just getting started with Arduino CBUS.
+
+- I have had the permission of the original GitHub repository owner to share this sketch through my public YouTube channel. "Model railway the easy way"
+
+- Extra sketches being added to save people having to alter the sketch.
+
+- I will be revisiting this project again due to my involvement with the Merseyside area group of MERG and will see how far I can take thisin the future.
+
+### Extra sketches added
+
+- 6 in 6 out added
+
+- 12 in 0 out added
+
+- 0 in 12 out added
