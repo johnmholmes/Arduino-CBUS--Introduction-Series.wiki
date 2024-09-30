@@ -10,7 +10,7 @@ https://youtu.be/875wmqbxqT8
 
 ### Stage 1 Added 2nd module
 
-- I have add a second module to the CBUS network in the same way as we did in page 3 of the wiki 
+- I have add a second module to the CBUS network in the same way as we did in page 10 of the wiki 
 - Node variables have been set for the inputs.
 - I have not yet grounded out the 6 input pins.
 
