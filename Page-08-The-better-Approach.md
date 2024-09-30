@@ -16,7 +16,7 @@ Page updated 30/9/24
 
 - Extra sketches being added to save people having to alter the sketch.
 
-- I will be revisiting this project again due to my involvement with the Merseyside area group of MERG and will see how far I can take thisin the future.
+- I will be revisiting this project again due to my involvement with the Merseyside area group & the CBUS User group of MERG and will see how far I can take this in the future.
 
 ### Extra sketches added
 
