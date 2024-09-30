@@ -1,10 +1,8 @@
-# Project page index.
-
 Wiki last update 30/9/2024
 
 ## Introduction
 
-When I started this repository I was totally new to CBUS® so this project is aimed at beginners who also want to use this Layout Control Bus system for there layouts. It is nothing to do with MERG, and is my opinions only.
+When I started this repository I was totally new to CBUS® so this project is aimed at beginners who also want to use this Layout Control Bus protocol for there layouts. It is nothing to do with MERG, and is my opinions only.
 
 The project will be split into various sections and the Wiki is a good tool for doing this. The home page will just be an index of the pages with limited information on it.
 
@@ -12,7 +10,7 @@ Objectives for this project.
 
 - To show how you could use CBUS® protocol by hard coding the Arduino units.
 
-- Or using the MERG CBUS approach for teaching the units how to react to messages on the bus.
+- Or using the MERG CBUS way for using the FCU for teaching the units how to react to events on the bus.
 
 The various sections / pages will show the various steps I have taken during the last year with this project.
 
