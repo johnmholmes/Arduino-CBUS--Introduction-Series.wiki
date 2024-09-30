@@ -1,6 +1,6 @@
 # Project page index.
 
-## Wiki last update 30/9/2024
+Wiki last update 30/9/2024
 
 ## Introduction
 
