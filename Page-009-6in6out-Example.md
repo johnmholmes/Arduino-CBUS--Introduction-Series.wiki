@@ -3,7 +3,7 @@ Page update 30/9/24
 ### CAN6in6out
 
 - This is based around the original sketch by the team with minimal changes to the sketch.
-- The sketch retains its original name of CANmINnOUT  this may get altered in the near future as I show an number of alternatives.
+
 - 4 minute video
 https://youtu.be/-fnb28kFDSo
 
