@@ -1,4 +1,4 @@
-## Last updated 8/1/24
+## Last updated 1/10/24
 
 ### MERG CANUSB4 Unit
 
@@ -8,7 +8,7 @@ To follow along with this guide you really need this kit from MERG.
 
 - The current price of the unit is £12.68 plus postage and packing.
 
-- Once you have joined you will have access to the kit locker page, which has many different kits you can use for CBUS.
+- Once you have joined you will have access to the kit locker page, which has many different kits you can use for CBUS [here.](https://www.merg.org.uk/resources/cbus)
 
 - The CANUSB4 is the method I will be using through out this journey.
 
