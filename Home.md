@@ -20,7 +20,7 @@ The project has its own playlist within my YouTube account.
 
 https://www.youtube.com/playlist?list=PL2Mz1GBib5AvkhqccWgp2SVZduu34eWef
 
-While some of these videos may have small mistakes in them they should help people to understand the various stages I have taken in my journey.
+While some of these videos may have small mistakes in them, they should help people to understand the various stages I have taken in my journey.
 
 ## Latest update
 
