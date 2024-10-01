@@ -118,16 +118,17 @@ software. Nodes (modules) can be given names linked to their NNs.
 
 Understanding Long and Short Events in CBUS:
 
-In CBUS, events are classified as either long or short based on the information they carry.
+- In CBUS, events are classified as either long or short based on the information they carry.
 
-Long events include a Node number (NN) and an Event number (EN), along with the operation code (op code).
-Short events only carry the Event number (EN) and the op code.
-The op code determines whether the event is long or short and indicates whether it represents an ON or OFF event.
+- Long events include a Node number (NN) and an Event number (EN), along with the operation code (op code).
+- Short events only carry the Event number (EN) and the op code.
+- The op code determines whether the event is long or short and indicates whether it represents an ON or OFF event.
 
 When a module receives an event, it must determine whether to act upon it:
 
-For long events, both the Node number (NN) and Event number (EN) are checked.
-For short events, only the Event number (EN) is verified.
+- For long events, both the Node number (NN) and Event number (EN) are checked.
+- For short events, only the Event number (EN) is verified.
+
 By convention, the Node number (NN) in a long event refers to the producer module's node number.
 
 ### Opcodes
