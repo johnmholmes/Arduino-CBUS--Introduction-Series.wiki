@@ -2,7 +2,11 @@ Page updated 30/9/24
 
 ## Introduction
 
-- This fork is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch creators.
+The series of NinMout or 6in6out is a fork of Martins example it is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch creators.
+
+- I have only altered a number of lines of code from his original version.
+
+- If any issues are found I will take the steps to correct them in my versions to save the team having to deal with them.
 
 - To assist people who have dyslexia and struggle with complicated documentation, I create short videos to try to show the different steps required.
 
