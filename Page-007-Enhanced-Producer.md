@@ -6,10 +6,10 @@ I wanted to add some more events to the producer node, Then this would allow for
 
 - Only required minor changes to the sketch to achieve this
 
-## The sketches
+### The sketches
 
 
-### The producer sketch
+- The producer sketch
 
 Here you can see the Cbus3_enet_producer.ino sketch.
 
