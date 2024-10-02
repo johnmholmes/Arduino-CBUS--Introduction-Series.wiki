@@ -13,7 +13,7 @@ This had to be altered to use with my Arduino Nano and MCP2515 module. This exam
 - The sketch mentioned it was possible to alter the speed of the servo using VarSpeedServo library by setting a node variable, this was not the case as the sketch had been setup with a fixed speed.
 - The trial came to an end once I realised the sketch was not setup to save the changes to the EEProm, which meant every time the unit was powered down it lost the saved open and closed positions of the servo.
 
-I reached out to the sketch creators, and have received some advise on some changes. A know working example was supplied which will need to be tested out in the near future.
+I reached out to the sketch creators, and have received some advise on some changes. A known working example was supplied which will need to be tested out in the near future.
 
 ## Alternative solution
 
