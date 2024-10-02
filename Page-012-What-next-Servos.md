@@ -4,7 +4,7 @@ Now we have the input and out sketches working well and documented. I want to wo
 
 My initial approach was to use one of the examples found in the Arduino IDE library called [MergCBUS](https://github.com/philsilvers/MergCBUS) as this had a simple example which was my starting point. 
 
-## merg_servos 
+### merg_servos 
 
 This had to be altered to use with my Arduino Nano and MCP2515 module. This example was very interesting as I was able to get the servo to respond within the FCU, but then found an number of issues I would need to address to move forward.
 
@@ -15,6 +15,6 @@ This had to be altered to use with my Arduino Nano and MCP2515 module. This exam
 
 I reached out to the sketch creators, and have received some advise on some changes. A known working example was supplied which will need to be tested out in the near future.
 
-## Alternative solution
+### Alternative solution
 
 I also reached out to another MERG member for help David Harris, My goal for my layout is to have a number of modules which can offer 2 servos and 8 Input/Outputs. He has created the sketch, and done some basic tests and will make the sketch available shortly for my testing. I will then look at the possibility of having a PCB designed and made for my layout.
