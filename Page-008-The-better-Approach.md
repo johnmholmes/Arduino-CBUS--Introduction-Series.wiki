@@ -29,3 +29,11 @@ The series of NinMout or 6in6out is a fork of Martins example it is here so I ca
 - 12 in 0 out added
 
 - 0 in 12 out added
+
+### Extra Library for debounce
+
+These sketches use an external libraries called 
+
+- Bounce2 to control the debounce of the switches. The library needs to be installed separately using the Arduino IDE library manager
+- Streaming
+- LEDControl This library is supplied in the folder for the sketch and contains 2 files.
