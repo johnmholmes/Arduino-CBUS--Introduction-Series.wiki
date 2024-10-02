@@ -1,6 +1,6 @@
 Last update 30/9/24
 
-## Arduino CBUS® Overview
+### Arduino CBUS® Overview
  
 This repository serves as a comprehensive record of my Arduino Nano exploration, specifically in conjunction with the MCP2515 module and the CBUS® protocol. Developed in 2007 and registered by Doctor Mike Bolton, the CBUS® protocol is freely available for both personal and commercial use. Henceforth, I will refer to it simply as CBUS in my documentation.
 
@@ -10,7 +10,7 @@ Enthusiastic Arduino micro-controller users have been actively working on adopti
 
 I initially delved into CBUS around two to three years ago but found it too complicated for adoption at that time. While I enjoy building kits, I felt limited by the available kit range and was more accustomed to crafting my own modules using Arduino and programming them to achieve precise functionalities. This decision was influenced by my passion for programming and the desire to achieve specific results.
 
-# Why my change of plans.
+### Why my change of plans.
 
 After a visit to Chester Cathedral to see Peter Waterman’s layout 'Making Tracks 2' and engaging in conversations with various members operating the layout, I experienced a transformative shift in my perspective. It came to my attention that a significant portion of the layout was being efficiently controlled using Arduino's running the Can bus system. This revelation reignited my interest in exploring the use of the CBUS protocol using Arduino's, a topic that had been discussed within MERG groups.
 
@@ -18,7 +18,7 @@ This newfound insight prompted a reconsideration of my initial decision to steer
 
 This change of thought was driven by the first hand experience of witnessing the success and efficiency of Arduino-based control systems, ultimately inspiring a revaluation of my earlier reservations about the CBUS protocol."
 
-## YouTube Channel
+### YouTube Channel
 
 - If you take a look at Part 1 video [here.](https://youtu.be/kYrg05snBPU) I give a brief overview.
 
