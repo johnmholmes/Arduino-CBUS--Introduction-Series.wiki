@@ -1,6 +1,6 @@
 Wiki last update 1/10/2024
 
-## Introduction
+### Introduction
 
 When I started this repository I was totally new to CBUS® so this project is aimed at beginners who also want to use this Layout Control Bus protocol for their layouts. It is not endorsed by MERG, and is my opinions only. This has only been made possible thanks to the work of a number of MERG members who have answered many of my questions raised. They have also made the libraries available for the sketches to work.
 
@@ -14,7 +14,7 @@ The project will be split into various sections, and the Wiki is a good tool for
 
 The various sections / pages will show the various steps I have taken during the last year with this project.
 
-## YouTube Channel
+### YouTube Channel
 
 The project has its own playlist within my YouTube account.
 
@@ -22,7 +22,7 @@ https://www.youtube.com/playlist?list=PL2Mz1GBib5AvkhqccWgp2SVZduu34eWef
 
 While some of these videos may have small mistakes in them, they should help people to understand the various stages I have taken in my journey.
 
-## Latest update
+### Latest update
 
 While I have created various repositories for CBUS I am now bringing some of these back into this one.
 
