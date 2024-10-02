@@ -20,7 +20,7 @@ To follow along with this guide you really need this kit from MERG.
 
 ![IMG_3230](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/cb01797d-cdaf-4558-ad45-2d99d5de8263)
 
-# LINK 2 setting
+### LINK 2 setting
 
 You will not see this mentioned in the instructions but this was advised to me by Ian Hart the person who designed the unit, and built my unit which has made this journey possible due to time constraints I have.
 
