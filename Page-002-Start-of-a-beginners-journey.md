@@ -12,7 +12,7 @@ Having looked at various source on the internet for some tips. I experimented wi
 
 - If you take a look at this short video it shows the setup [here.](https://youtu.be/7KzJbrHYHvM)
 
-# CBUS2515 library 
+### CBUS2515 library 
 
 - The library at the start of my journey is at 1.1.19
 
@@ -38,7 +38,7 @@ The documentation for the library can be found [here.](https://github.com/MERG-D
 
 With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, (FLiM) Full Layout implementation Model compliant module
 
-# Cbus Basic Information
+### Cbus Basic Information
 
 CBUS was setup to use only 7 bit for the can ID out of the 11 bit header, as this allows for 128 modules on a bus which is more than the 110 recommended. the remain 4 bits are used for setting the priorities when the Can arbitration comes into play. This through me at first, and I am still looking into how they set these first 4 bits via the teaching of events. It seems the opcodes play a big part in this, this will become clearer in the next 2 weeks. 18/12/2023
 
@@ -150,6 +150,6 @@ See example from JMRI using a turnout table and the CBUS monitor.
 
 ![Screenshot 2023-12-16 142325](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/e682d15f-3a33-42eb-8bba-429f5584685d)
 
-# This page is a work in progress
+### This page is a work in progress
 
 
