@@ -16,3 +16,5 @@ https://youtu.be/-fnb28kFDSo
 - Line 111 const byte LED[] = { 3, 4, 5, 6, 7, 8 };     // LED pin connections through a 1K8 resistor
 
 - Line 112 const byte SWITCH[] = { A0, A1, A2, A3, A4, A5 };  // Module Switch takes input to 0V.
+
+- Due to minor tweaks to the code the line numbers may change without notice.
