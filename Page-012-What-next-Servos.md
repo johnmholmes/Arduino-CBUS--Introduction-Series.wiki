@@ -4,10 +4,11 @@ Now we have the input and out sketches working well and documented. I want to wo
 
 My initial approach was to use one of the examples found in the Arduino IDE library called [MergCBUS](https://github.com/philsilvers/MergCBUS) as this had a simple example which was my starting point. 
 
-### merg_servos 
+### merg_servos
 
 This had to be altered to use with my Arduino Nano and MCP2515 module. This example was very interesting as I was able to get the servo to respond within the FCU, but then found an number of issues I would need to address to move forward.
 
+- merg_servo_v1 is in the example folder for reference only at this stage.
 - The first was understanding how to use the FCU to configure the module.
 - I was only able to control 2 servos for some reason, while this would not be an issue for my layout the sketch suggested more could be done.
 - The sketch mentioned it was possible to alter the speed of the servo using VarSpeedServo library by setting a node variable, this was not the case as the sketch had been setup with a fixed speed.
