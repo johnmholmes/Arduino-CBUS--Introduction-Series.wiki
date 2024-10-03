@@ -1,4 +1,4 @@
-Wiki last update 1/10/2024
+Wiki last update 3/10/2024
 
 ### Introduction
 
@@ -26,5 +26,6 @@ While some of these videos may have small mistakes in them, they should help peo
 
 While I have created various repositories for CBUS I am now bringing some of these back into this one.
 
+- I have also update 4 of the hard coded examples as they had become broken by a library change.
 
 
