@@ -6,7 +6,7 @@ The series of examples in my repository are based on the mINnOUT from Martins ex
 
 - I have only altered a number of lines of code from his original version.
 - I have a different approach so my examples may end up out of step with Martin's versions [here.](https://github.com/MartinDaCosta53/CANmINnOUT)
-- The 1In1OUT example can be found [here.](https://github.com/MERG-DEV/CBUS2515)
+- The 1IN1OUT example can be found [here.](https://github.com/MERG-DEV/CBUS2515)
 - If any issues are found I will take the steps required to correct them in my versions to save the team having to deal with them.
 - There is a another version of Martins which is being worked on for the VLCB project. [here](https://github.com/SvenRosvall/VLCB-Arduino)
 - To assist people who have dyslexia and struggle with complicated documentation, I create short videos to try to show the different steps required.
