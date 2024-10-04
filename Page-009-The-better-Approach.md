@@ -2,12 +2,12 @@ Page updated 1/10/24
 
 ## Introduction
 
-The series of NinMout or 6in6out is a fork of Martins example it is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch creators.
+The series of mINnOUT or in my case 6in6out has been built from Martins example, it is here so I can experiment with the Arduino Nano and small readily available can modules. This would not be possible with out the great work of the original sketch creators.
 
 - I have only altered a number of lines of code from his original version.
-
-- If any issues are found I will take the steps to correct them in my versions to save the team having to deal with them.
-
+- I have a different approach so my examples may end up out of step with Martin's versions [here.](https://github.com/MartinDaCosta53/CANmINnOUT)
+- If any issues are found I will take the steps required to correct them in my versions to save the team having to deal with them.
+- There is a another version of Martins which is being worked on for the VLCB project. [here](https://github.com/SvenRosvall/VLCB-Arduino)
 - To assist people who have dyslexia and struggle with complicated documentation, I create short videos to try to show the different steps required.
 
 - To help member of MERG, who find it very difficult to solder up the various MERG kits. By offering them an affordable alternative to use CBUS. Which was Martins original way of doing things before the MERG kit 110 was produced.
