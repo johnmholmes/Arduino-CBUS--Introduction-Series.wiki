@@ -26,4 +26,4 @@ I did try this 1in1out example but had a few issues which was a bit off putting 
 
 ### MergCBUS library
 
-I have also had an experiment with this library initially for servo control. for more details see page 13 "What Next Servos" 
+I have also had an experiment with this library initially for servo control. for more details see the page [What Next Servos](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/wiki/Page-013-What-next-Servos)
