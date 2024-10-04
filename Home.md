@@ -1,4 +1,4 @@
-Wiki last update 3/10/2024
+Wiki last update 4/10/2024
 
 ### Introduction
 
@@ -16,9 +16,7 @@ The various sections / pages will show the various steps I have taken during the
 
 ### YouTube Channel
 
-The project has its own playlist within my YouTube account.
-
-https://www.youtube.com/playlist?list=PL2Mz1GBib5AvkhqccWgp2SVZduu34eWef
+The project has its own [YouTube Arduino CBUS Playlist](https://www.youtube.com/playlist?list=PL2Mz1GBib5AvkhqccWgp2SVZduu34eWef) within my YouTube account.
 
 While some of these videos may have small mistakes in them, they should help people to understand the various stages I have taken in my journey.
 
