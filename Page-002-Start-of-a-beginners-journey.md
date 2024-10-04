@@ -8,36 +8,6 @@ The absence of my usual layout and hobbies provided an ideal opportunity to enga
 
 The learning of Can can be found [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano)
 
-Having looked at various source on the internet for some tips. I experimented with the Arduino mcp_can library. Once I felt I had enough experience I started to look at the example sketches that are provided with the Arduino IDE CBUS2515 library by Duncan Greenwood. In the Arduino IDE please install the CBUS2515 library
-
-- If you take a look at this short video it shows the setup [here.](https://youtu.be/7KzJbrHYHvM)
-
-### CBUS2515 library 
-
-- The library at the start of my journey is at 1.1.19
-
-- This may get a update in the near future to amend some minor issues.
-
-There are 3 examples that are available.
-
-- Cbus_1in1out
-
-- CBUS_empty
-
-- CBUS_long_message_example
-
-The documentation for the library can be found [here.](https://github.com/MERG-DEV/CBUS2515)
-
-- Examples have been stable since last year
-
-- The example documentation has not been edited in the last 2 years.
-
-- The has been updates to some of the library dependencies to fix some issues.
-
-- You will also need 2 other 3rd party libraries to be able to follow along with the examples. ACAN2515 and Streaming
-
-With all the libraries available you have a complete CBUS module using the Arduino environment. A minimum of additional code is required to create a fully functional, (FLiM) Full Layout implementation Model compliant module
-
 ### Cbus Basic Information
 
 CBUS was setup to use only 7 bit for the can ID out of the 11 bit header, as this allows for 128 modules on a bus which is more than the 110 recommended. the remain 4 bits are used for setting the priorities when the Can arbitration comes into play. This through me at first, and I am still looking into how they set these first 4 bits via the teaching of events. It seems the opcodes play a big part in this, this will become clearer in the next 2 weeks. 18/12/2023
