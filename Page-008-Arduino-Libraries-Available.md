@@ -6,10 +6,9 @@ To move forward with this project I decided to use investigate some ready made l
 
 ### CBUS2515 library 
 
-this library by Duncan Greenwood is being used by a number of more experienced programmers within MERG. 
+This library by Duncan Greenwood is being used by a number of more experienced programmers within MERG. 
 
-
-- The library Documentation can be found in this repository.
+- The library Documentation can be found in this repository under CBUS2515 documentation.
 - If you take a look at this short video it shows the setup required to get them [here.](https://youtu.be/7KzJbrHYHvM)
 - The library at the start of my journey is at 1.1.19.
 - This may get a update in the near future to amend some minor issues.
@@ -23,7 +22,7 @@ There are 3 examples that are available.
 
 ### Conclusion 
 
-I did try this 1in1out example but had a few issues which was a bit off putting at first which made me take a break from this project.
+I did try the 1in1out example. My lack of understand how this library worked meant, I had a few issues which was a bit off putting at first. Which made me take a break from this project for a short time to reflect on it. After the break I found Martin's version of this sketch which had more documentation which was the icing on the cake for me.
 
 ### MergCBUS library
 
