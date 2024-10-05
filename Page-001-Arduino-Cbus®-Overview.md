@@ -4,6 +4,8 @@ Last update 30/9/24
  
 This repository serves as a comprehensive record of my Arduino Nano exploration, specifically in conjunction with the MCP2515 module and the CBUS® protocol. Developed in 2007 and registered by Doctor Mike Bolton, the CBUS® protocol is freely available for both personal and commercial use. Henceforth, I will refer to it simply as CBUS in my documentation.
 
+![s1](https://github.com/user-attachments/assets/3b96c2d8-67de-414d-b094-f9d3b31f5480)
+
 The CBUS protocol has gained widespread adoption among MERG (Model Electronic Railway Group) members, particularly when used in conjunction with kits featuring PIC micro-controllers. These kits come preloaded with firmware on the PIC, and users can employ programs like FCU (FLiM Configuration Utility) or JMRI (Java model railroad interface) node manager to teach these units to respond to specific events transmitted along the Can bus. The first generation of kits used dip switches to teach the units.
 
 Enthusiastic Arduino micro-controller users have been actively working on adopting the CBUS protocol for various Arduino devices. MERG has released an Arduino shield kit 110 intended for use as a development platform for Can bus. Enabling the creation of diverse future kits.
