@@ -1,4 +1,4 @@
-## Last updated 5/10/24
+Last updated 5/10/24
 
 ### MERG CANUSB4 Unit
 
