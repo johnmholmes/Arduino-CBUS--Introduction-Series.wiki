@@ -1,4 +1,4 @@
-## Last updated 5/10/24
+Last updated 5/10/24
 
 My journey into the realm of Arduino, Can bus, and eventually CBUS began during a vacation, away from my layout and hobbies. Fuelled by a desire to keep my mind active and explore new problem solving approaches, I took advantage of having access to a laptop and a pair of Arduino Nano's. Eager to dive into the world of Can bus, I purchased five MCP2515 modules to start my exploration.
 
