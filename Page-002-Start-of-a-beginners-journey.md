@@ -6,7 +6,7 @@ Choosing to delve into the Can bus system initially was a deliberate decision. I
 
 The absence of my usual layout and hobbies provided an ideal opportunity to engage in this educational pursuit, and the journey began with a series focused on understanding and working with the Can bus system. 
 
-The learning of Can can be found [here.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano)
+GitHub [Can Bus series.](https://github.com/johnmholmes/YouTube-Can-Arduino-Nano)
 
 ### Cbus Basic Information
 
