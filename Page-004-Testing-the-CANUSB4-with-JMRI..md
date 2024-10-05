@@ -49,10 +49,11 @@ Here you can see the c bus message window, and it is showing the it is a message
 
 ### Sketch Used.
 
-![Screenshot 2024-01-07 202545](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/54f8154c-3e40-4ddd-8176-dc16577f6158)
+Here is the sketch, I have written to test the CANUSB4, connected to JMRI. I have kept the sketch as simple as possible at this point. I am using the mcp_can library as seen in earlier can bus videos rather than the CBUS libraries.
 
-- Here is the sketch, I have written to test the CANUSB4, connected to JMRI. I have kept the sketch as simple as possible at this point. I am using the mcp_can library as seen in earlier can bus videos rather than the CBUS libraries.
+![cb1](https://github.com/user-attachments/assets/bedd0a05-4cd8-4c2c-8ae3-f2dc817d83c6)
 
-![Screenshot 2024-01-07 202608](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/f3009089-0d83-491c-bcbd-8a909f9bdd61)
+Here you can see, the make up of the can frame, and the data part of the message. If you have any questions please feel free to leave a comment, or send an email to myself via the channel email address.  In the next video I will look at a consumer node to act on the events received. Thank you for watching.
 
-- Here you can see, the make up of the can frame, and the data part of the message. If you have any questions please feel free to leave a comment, or send an email to myself via the channel email address.  In the next video I will look at a consumer node to act on the events received. Thank you for watching.
+![cb2](https://github.com/user-attachments/assets/3f403e29-c1bc-472d-acab-4c8c4f2ffe9e)
+
