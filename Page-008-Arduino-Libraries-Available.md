@@ -9,9 +9,9 @@ To move forward with this project I decided to use investigate some ready made l
 this library by Duncan Greenwood is being used by a number of more experienced programmers within MERG. 
 
 
-- The library Documentation can be found [Arduino CBUS Library Instructions 1.1.pdf](https://github.com/user-attachments/files/17266054/Arduino.CBUS.Library.Instructions.1.1.pdf)
+- The library Documentation can be found in this repository.
 - If you take a look at this short video it shows the setup required to get them [here.](https://youtu.be/7KzJbrHYHvM)
-- The library at the start of my journey is at 1.1.19
+- The library at the start of my journey is at 1.1.19.
 - This may get a update in the near future to amend some minor issues.
 
 There are 3 examples that are available.
