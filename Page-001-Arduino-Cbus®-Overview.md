@@ -2,7 +2,7 @@ Last update 30/9/24
 
 ### Arduino CBUS® Overview
  
-This repository serves as a comprehensive record of my Arduino Nano exploration, specifically in conjunction with the MCP2515 module and the CBUS® protocol. Developed in 2007 and registered by Doctor Mike Bolton, the CBUS® protocol is freely available for both personal and commercial use. Henceforth, I will refer to it simply as CBUS in my documentation.
+This repository serves as a comprehensive record of my Arduino Nano exploration, specifically in conjunction with the MCP2515 module and the [CBUS®](https://github.com/cbus-traincontrol/cbus-traincontrol.github.io) protocol. Developed in 2007 and registered by Doctor Mike Bolton, the CBUS® protocol is freely available for both personal and commercial use. Henceforth, I will refer to it simply as CBUS in my documentation.
 
 ![s1](https://github.com/user-attachments/assets/3b96c2d8-67de-414d-b094-f9d3b31f5480)
 
