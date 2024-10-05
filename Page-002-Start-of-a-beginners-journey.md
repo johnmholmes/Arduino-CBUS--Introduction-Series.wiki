@@ -1,4 +1,4 @@
-## Last updated 1/10/24
+## Last updated 5/10/24
 
 My journey into the realm of Arduino, Can bus, and eventually CBUS began during a vacation, away from my layout and hobbies. Fuelled by a desire to keep my mind active and explore new problem solving approaches, I took advantage of having access to a laptop and a pair of Arduino Nano's. Eager to dive into the world of Can bus, I purchased five MCP2515 modules to start my exploration.
 
@@ -106,7 +106,7 @@ By convention, the Node number (NN) in a long event refers to the producer modul
 
 I am slowly finding my way around the various opcodes here are Mnemonic and hex values. more details can be found [here.](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/files/13702257/CBUS.5.0.Rev.A1.specification.pdf) 
 
-or directly from cbus train controller [here.](https://github.com/cbus-traincontrol/cbus-traincontrol.github.io)
+or directly from [cbus train controller.](https://github.com/cbus-traincontrol/cbus-traincontrol.github.io)
 
 - ACON long event hex 90
 
@@ -120,6 +120,6 @@ See example from JMRI using a turnout table and the CBUS monitor.
 
 ![Screenshot 2023-12-16 142325](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/e682d15f-3a33-42eb-8bba-429f5584685d)
 
-### This page is a work in progress
+
 
 
