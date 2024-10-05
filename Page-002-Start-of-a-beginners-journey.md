@@ -24,19 +24,14 @@ CBUS guarantees that each frame-header is unique by including a unique-identifie
 - The first two bits are know as the major priority bits, this has 3 possible values, 
 
   - 00 = Emergency priority 0. 
-
   - 01 = High priority 1. 
-
   - 10 = Normal priority 2. 
 
 - The 3rd & 4th bits are know as the minor priority bits, This has 4 possible values, 
 
   - 00 = High access 0. 
-
   - 01 = Above Normal access 1. 
-
   - 10 = Normal access 2. 
-  
   - 11 = Low access 3.
 
 - The 5 to 11 are used for the Can ID in CBUS
@@ -71,13 +66,10 @@ combination of both.
 - Although initial configuration requires a PC tool, subsequent operation doesn’t need a PC to be involved.
 (CBUS has no ‘node manager’ requirement)
 There is a comprehensive set of OpCodes and
-
 - including the ability to read back all settings to a file for subsequent reinstatement if required. 
-
 - As all nodes need to accessed by the configuration tool, both producers and consumers must have node
 numbers. These are a 16 bit range (1 to 65535) and would normally be allocated by the configuration
 software. Nodes (modules) can be given names linked to their NNs.
-
 - A Node number of 00 00 is a special case reserved for SLiM consumer nodes and configuration software.
 
 ### Node Numbers
@@ -89,7 +81,6 @@ software. Nodes (modules) can be given names linked to their NNs.
 Understanding Long and Short Events in CBUS:
 
 - In CBUS, events are classified as either long or short based on the information they carry.
-
 - Long events include a Node number (NN) and an Event number (EN), along with the operation code (op code).
 - Short events only carry the Event number (EN) and the op code.
 - The op code determines whether the event is long or short and indicates whether it represents an ON or OFF event.
@@ -109,11 +100,8 @@ I am slowly finding my way around the various opcodes here are Mnemonic and hex 
 or directly from [cbus train controller.](https://github.com/cbus-traincontrol/cbus-traincontrol.github.io)
 
 - ACON long event hex 90
-
 - ACOF long event hex 91
-
 - ASON short event hex 98
-
 - ASOF short event hex 99
 
 See example from JMRI using a turnout table and the CBUS monitor.
