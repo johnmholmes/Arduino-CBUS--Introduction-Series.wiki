@@ -7,8 +7,8 @@ To follow along with this guide you really need this kit from MERG.
 ![IMG_3230](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/cb01797d-cdaf-4558-ad45-2d99d5de8263)
 
 - To join MERG you will need to [visit.](https://www.merg.org.uk/) the cost of a yearly subscription depends on your location.
-- The current price of the unit was £12.68 plus postage and packing when I started the series.
-- Once you have joined you will have access to the kit locker page, which has many different kits you can use for CBUS [here.](https://www.merg.org.uk/resources/cbus)
+- The price of the unit was £12.68 plus postage and packing when I started the series.
+- Once you have joined you will have access to the kit locker page, which has many different kits you can use for [CBUS Kits.](https://www.merg.org.uk/resources/cbus)
 - The CANUSB4 is the method I will be using through out this journey.
 - The kit comes with a 4 page build instructions which needs to be followed.
 - The CANUSB4 has one USB port. This can be shared using the CBUS SERVER. This makes it possible to use e.g. JMRI and FCU from one CANUSB4.
