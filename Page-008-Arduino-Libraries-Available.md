@@ -1,4 +1,4 @@
-Page updated 4/10/2024
+Page updated 6/10/2024
 
 ### Introduction
 
@@ -23,6 +23,8 @@ There are 3 examples that are available.
 ### Conclusion 
 
 I did try the 1in1out example. My lack of understand how this library worked meant, I had a few issues which was a bit off putting at first. Which made me take a break from this project for a short time to reflect on it. After the break I found Martin's version of this sketch which had more documentation which was the icing on the cake for me.
+- The main issue I struggled to get my head around was the library CBUSswitch / CBUSSwitch, at first because when I tried to compile it on a Windows based machine it would fail to compile. This issue has been resolved the library is CBUSswitch but the folder it is in is labelled CBUSSwitch on a Windows machine I not sure what other operating systems do.
+- The next issue I had was learning how to use the MERG FCU with these modules. This was resolved with the help of Sven another MERG member who gave the solution. Duncan uses JMRI to do his module configurations as he uses a MAC PC.
 
 ### MergCBUS library
 
