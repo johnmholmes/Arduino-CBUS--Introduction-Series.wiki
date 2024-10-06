@@ -9,8 +9,8 @@ To move forward with this project I decided to use investigate some ready made l
 This library by Duncan Greenwood is being used by a number of more experienced programmers within MERG. 
 
 - The library Documentation can be found in this repository under CBUS2515 documentation.
-- If you take a look at this short video it shows the setup required to get them [here.](https://youtu.be/7KzJbrHYHvM)
-- The library at the start of my journey is at 1.1.19.
+- If you take a look at this short [video](https://youtu.be/7KzJbrHYHvM) it shows the setup required to get them.
+- The library at the start of my journey was at 1.1.19.
 - This may get a update in the near future to amend some minor issues.
 
 There are 3 examples that are available.
