@@ -20,6 +20,5 @@ I reached out to the sketch creators, and have received some advise on some chan
 
 This sketch has not been tested by me yet and may get altered after the 15 October 2024 when I get a chance to try it out.
 
-### Alternative solution
 
-I also reached out to another MERG member for help David Harris, My goal for my layout is to have a number of modules which can offer 2 servos and 8 Input/Outputs. He has created the sketch, and done some basic tests and will make the sketch available shortly for my testing. I will then look at the possibility of having a PCB designed and made for my layout.
+
